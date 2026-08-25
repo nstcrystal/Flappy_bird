@@ -25,6 +25,11 @@ Dự án này là một reimplementation của game Flappy Bird kinh điển v�
 ## Cách chạy
 
 ```bash
+# Clone repository
+git clone https://github.com/nstcrystal/Flappy_bird.git
+cd Flappy_bird
+
+# Chạy game
 python flappy_bird.py
 ```
 
